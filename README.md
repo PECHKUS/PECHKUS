@@ -6,7 +6,7 @@
        alt="Embedded Systems Banner" width="600" />
 </p>
 
-<h3 align="center">A passionate developer from India</h3>
+<h3 align="center">A passionate low level and system level Embedded software developer</h3>
 
 ---
 
