@@ -1,58 +1,74 @@
-<h1 align="center">Hi 👋, I'm Parnavo Pal</h1>
+<h1 align="center">Hi 👋, I'm Parnavo</h1>
+
+
+
+<h3 align="center">
+Embedded Systems | Low-Level Software | Hardware-Aware Development
+</h3>
 
 <p align="center">
-  <!-- Replace this link with your custom static banner -->
-  <img src="https://raw.githubusercontent.com/Parnavo-Pal/Parnavo-Pal/main/assets/embedded_systems_banner.png" 
-       alt="Embedded Systems Banner" width="600" />
+I enjoy working at the boundary where software meets silicon.
 </p>
 
-<h3 align="center">A passionate low level and system level Embedded software developer</h3>
+---
+
+## 👨‍💻 About Me
+
+- 🎓 3rd-year **Electronics & Communication Engineering** student  
+- 🧠 Focused on understanding **how CPUs execute code**, not just how to write it  
+- 🔧 Interested in building **predictable, real-time embedded systems**  
+- 🎯 Seeking an entry-level **core embedded role** with long-term growth
 
 ---
 
-- 🌱 I’m currently learning **Device driver development and BSP integration for newly developed boards**  
-- 💬 Ask me about **CPU and low-level code**  
-- 📫 How to reach me: **parnavo2023@gmail.com**  
-- ⚡ Fun fact: **I do not run behind the showoff**
+## 🔍 What I’m Currently Exploring
+
+-  **RTOS fundamentals** — task scheduling, context switching, synchronization  
+-  **CPU architecture** — ARM, 8086 (instruction flow, registers, memory models)  
+-  **Embedded C** — writing hardware-aware, efficient code  
+-  **Verilog HDL** — describing hardware behavior at RTL level  
 
 ---
 
-<h3 align="left">Connect with me:</h3>
+## 🛠️ Technical Skills
+
+### Languages
+- C 
+- C++
+- Verilog HDL
+- Python 
+
+### Embedded & System Concepts
+- Microcontroller programming
+- Interrupts, timers, memory-mapped I/O
+- RTOS concepts
+- CPU architecture basics (ARM, 8086)
+- Hardware–software interaction
+- Interfacing Multiple hardware components 
+---
+
+## 🧠 How I Think as an Engineer
+
+- I prefer **understanding the execution path** over memorizing APIs  
+- I believe most embedded bugs are **timing and state problems**, not syntax issues  
+- I value simple designs that behave well under constraints  
+
+> “If you can explain what every part of the system is doing at a given moment, most bugs stop being mysterious.”
+
+---
+
+## 📫 Connect With Me
+
 <p align="left">
-<a href="https://twitter.com/@Parnavo_Pal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@Parnavo_Pal" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/parnavo-pal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="parnavo pal" height="30" width="40" /></a>
-<a href="https://instagram.com/p_pal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="p_pal" height="30" width="40" /></a>
+  <a href="https://www.linkedin.com/in/parnavopalsrmap/" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
+         height="30" width="40" />
+  </a>
+  <a href="https://x.com/Parnavo_Pal" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg"
+         height="30" width="40" />
+  </a>
 </p>
 
 
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> 
-  </a> 
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-  </a> 
-</p>
+📧 **Email:** parnavo2023@gmail.com
